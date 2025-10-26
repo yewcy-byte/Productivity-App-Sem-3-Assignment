@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+
+  <style>
+    .register-btn {
+  display: inline-block;
+  padding: 10px 15px;
+  margin-top: 10px;
+  background: #b3b3b3;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.register-btn:hover {
+  background: #0056b3;
+}
+
+    body {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      background:#f0f0f0;
+    }
+    .login-box {
+      background:#fff;
+      padding:40px;
+      border-radius:8px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.2);
+      width:300px;
+      text-align:center;
+    }
+    input,button {
+      width: 100%;
+      margin: 5px 0;
+      padding:8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <h1>Welcome to Utilis</h1>
+
+    <!-- ✅ Proper login form -->
+    <form method="POST" action="login.php">
+      <input type="text" name="username" placeholder="Enter Username" required>
+      <input type="password" name="password" placeholder="Enter Password" required>
+      <button type="submit">Login</button>
+    </form>
+
+<a href="register.html" class="register-btn">Register Here</a>
+  </div>
+
+
+
+</body>
+</html>
